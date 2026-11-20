@@ -76,7 +76,9 @@ Identifiers are listed under the legal entity they belong to: Golden Ark General
 **GLEIF record:** https://search.gleif.org/#/record/25490075P111ZCBZ6073  
 **Bloomberg LEI view:** https://lei.bloomberg.com/leis/view/25490075P111ZCBZ6073  
 **GLEIF relationship (Level 2):** directly and ultimately consolidated by Golden Ark General Trading (FZC) LLC (LEI 98450040E688696D1C47)  
-**LSEG / Refinitiv PermID:** 6000514681 — https://permid.org/1-6000514681
+**LSEG / Refinitiv PermID:** 6000514681 — https://permid.org/1-6000514681  
+**S&P Capital IQ Company ID:** 2028901820 — https://www.capitaliq.com/CIQDotNet/company/tearsheet.aspx?companyid=2028901820 (subscription)  
+**Bureau van Dijk (BvD ID):** HKLEI3504211
 
 ---
 

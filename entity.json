@@ -1,6 +1,6 @@
 {
-  "version": "2.2",
-  "last_updated_utc": "2026-11-07",
+  "version": "2.3",
+  "last_updated_utc": "2026-11-20",
   "legal_name": "Golden Ark General Trading (FZC) LLC",
   "legal_name_ar": "القوس الذهبي للتجارة العامة (شركة منطقة حرة)",
   "trade_name": "Golden Ark Reserve",
@@ -39,6 +39,8 @@
       },
       "lei": "25490075P111ZCBZ6073",
       "refinitiv_permid": "6000514681",
+      "sp_capital_iq_company_id": "2028901820",
+      "bvd_id": "HKLEI3504211",
       "gleif_relationship": {
         "source": "GLEIF Level 2 relationship records",
         "direct_parent_lei": "98450040E688696D1C47",
@@ -246,7 +248,8 @@
       "entity": "Golden Ark Reserve Limited",
       "gleif": "https://search.gleif.org/#/record/25490075P111ZCBZ6073",
       "bloomberg_lei_view": "https://lei.bloomberg.com/leis/view/25490075P111ZCBZ6073",
-      "permid": "https://permid.org/1-6000514681"
+      "permid": "https://permid.org/1-6000514681",
+      "sp_capital_iq_tearsheet": "https://www.capitaliq.com/CIQDotNet/company/tearsheet.aspx?companyid=2028901820"
     },
     "memberships": {
       "rjc": "https://www.responsiblejewellery.com/member/golden-ark-general-trading-fzc-llc/",

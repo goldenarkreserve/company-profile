@@ -1,6 +1,6 @@
 # PRESS / Media Coverage Index
 
-This file provides a structured public index of selected media pickups, issuer disclosures, public references, and syndicated publication links related to **Golden Ark General Trading (FZC) LLC** and the trade name / brand **Golden Ark Reserve**.
+This file provides a structured public index of selected media pickups, issuer disclosures, public references, and syndicated publication links related to **Golden Ark Reserve** — the trade name of an international group of companies: **Golden Ark General Trading (FZC) LLC** (Oman) and its wholly-owned Hong Kong subsidiary **Golden Ark Reserve Limited**.
 
 The purpose of this document is to support:
 - preliminary due diligence

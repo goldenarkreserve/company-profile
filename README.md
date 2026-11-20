@@ -119,6 +119,8 @@ Golden Ark Reserve publishes institutional market notes on physical gold acquisi
 - Business Registration (BR, Hong Kong): **81486435**
 - LEI: **25490075P111ZCBZ6073**
 - LSEG / Refinitiv PermID: **6000514681**
+- S&P Capital IQ Company ID: **2028901820**
+- BvD ID: **HKLEI3504211**
 - GLEIF relationship (Level 2): directly and ultimately consolidated by Golden Ark General Trading (FZC) LLC (LEI 98450040E688696D1C47)
 
 ---
@@ -139,6 +141,7 @@ Golden Ark Reserve publishes institutional market notes on physical gold acquisi
 - GLEIF LEI record: https://search.gleif.org/#/record/25490075P111ZCBZ6073
 - Bloomberg LEI view: https://lei.bloomberg.com/leis/view/25490075P111ZCBZ6073
 - LSEG / Refinitiv PermID record: https://permid.org/1-6000514681
+- S&P Capital IQ tearsheet (subscription): https://www.capitaliq.com/CIQDotNet/company/tearsheet.aspx?companyid=2028901820
 
 Full reference map: [VERIFICATION.md](https://github.com/GoldenArkGeneralTrading/company-profile/blob/main/VERIFICATION.md) · [verification.html](https://goldenarkgeneraltrading.github.io/company-profile/verification.html) (GitHub Pages)
 
@@ -188,7 +191,7 @@ OCCI is Oman’s national chamber, representing registered members and serving a
 - **Framagit repository:** https://framagit.org/goldenark/golden-ark-reserve (Framagit Pages: https://goldenark.frama.io/golden-ark-reserve/; insights: [Capital & Gold Insights](https://goldenark.frama.io/golden-ark-reserve/insights.html); press: [Press / Media Coverage Index](https://goldenark.frama.io/golden-ark-reserve/press.html); machine files: [entity.json](https://goldenark.frama.io/golden-ark-reserve/entity.json), [entity.jsonld](https://goldenark.frama.io/golden-ark-reserve/entity.jsonld))
 - **GitHub repository (this repository):** https://github.com/GoldenArkGeneralTrading/company-profile (includes: [VERIFICATION.md](https://github.com/GoldenArkGeneralTrading/company-profile/blob/main/VERIFICATION.md), [PRESS.md](https://github.com/GoldenArkGeneralTrading/company-profile/blob/main/PRESS.md), [entity.json](https://github.com/GoldenArkGeneralTrading/company-profile/blob/main/entity.json), [entity.jsonld](https://github.com/GoldenArkGeneralTrading/company-profile/blob/main/entity.jsonld); GitHub Pages: https://goldenarkgeneraltrading.github.io/company-profile/; machine files: [entity.json](https://goldenarkgeneraltrading.github.io/company-profile/entity.json), [entity.jsonld](https://goldenarkgeneraltrading.github.io/company-profile/entity.jsonld))
 - **GitLab repository:** https://gitlab.com/goldenarkreserve-group/company-profile (GitLab Pages: https://company-profile-43c34c.gitlab.io/; machine files: [entity.json](https://company-profile-43c34c.gitlab.io/entity.json), [entity.jsonld](https://company-profile-43c34c.gitlab.io/entity.jsonld))
-- **Codeberg repository:** https://codeberg.org/goldenarkreserve/entity-verification (Codeberg Pages: https://goldenarkreserve.codeberg.page/company-profile/; machine files: [entity.json](https://codeberg.org/goldenarkreserve/entity-verification/src/branch/main/entity.json), [entity.jsonld](https://codeberg.org/goldenarkreserve/entity-verification/src/branch/main/entity.jsonld))
+- **Codeberg repository:** https://codeberg.org/goldenarkreserve/company-profile (Codeberg Pages: https://goldenarkreserve.codeberg.page/company-profile/; machine files: [entity.json](https://goldenarkreserve.codeberg.page/company-profile/entity.json), [entity.jsonld](https://goldenarkreserve.codeberg.page/company-profile/entity.jsonld); data repository: https://codeberg.org/goldenarkreserve/entity-verification)
 - **Bitbucket repository:** https://bitbucket.org/goldenarkreserve/company-profile (Bitbucket Pages: https://goldenarkreserve.bitbucket.io/; machine files: [entity.json](https://goldenarkreserve.bitbucket.io/entity.json), [entity.jsonld](https://goldenarkreserve.bitbucket.io/entity.jsonld))
 
 ---
@@ -197,6 +200,6 @@ OCCI is Oman’s national chamber, representing registered members and serving a
 
 **Capital & Gold Insights:** [GitHub Pages](https://goldenarkgeneraltrading.github.io/company-profile/insights.html)
 
-**Additional profiles and repositories:** [GitHub Pages](https://goldenarkgeneraltrading.github.io/company-profile/) · [Framagit repo](https://framagit.org/goldenark/golden-ark-reserve) · [Framagit Pages](https://goldenark.frama.io/golden-ark-reserve/) · [GitLab repo](https://gitlab.com/goldenarkreserve-group/company-profile) · [GitLab Pages](https://company-profile-43c34c.gitlab.io/) · [Codeberg repo](https://codeberg.org/goldenarkreserve/entity-verification) · [Codeberg Pages](https://goldenarkreserve.codeberg.page/company-profile/) · [Bitbucket Pages](https://goldenarkreserve.bitbucket.io/) · [Bitbucket repo](https://bitbucket.org/goldenarkreserve/company-profile) · [Wikidata](https://www.wikidata.org/wiki/Q137885502) · [Grokipedia](https://grokipedia.com/page/Golden_Ark_Reserve) · [EverybodyWiki](https://en.everybodywiki.com/Golden_Ark_Reserve) · [HandWiki](https://handwiki.org/wiki/Company:Golden_Ark_General_Trading_(FZC)_LLC) · [LinkedIn](https://www.linkedin.com/company/golden-ark-general-trading) · [YouTube](https://www.youtube.com/@GoldenArkReserve) · [Crunchbase](https://www.crunchbase.com/organization/golden-ark-reserve)
+**Additional profiles and repositories:** [GitHub Pages](https://goldenarkgeneraltrading.github.io/company-profile/) · [Framagit repo](https://framagit.org/goldenark/golden-ark-reserve) · [Framagit Pages](https://goldenark.frama.io/golden-ark-reserve/) · [GitLab repo](https://gitlab.com/goldenarkreserve-group/company-profile) · [GitLab Pages](https://company-profile-43c34c.gitlab.io/) · [Codeberg repo](https://codeberg.org/goldenarkreserve/company-profile) · [Codeberg Pages](https://goldenarkreserve.codeberg.page/company-profile/) · [Bitbucket Pages](https://goldenarkreserve.bitbucket.io/) · [Bitbucket repo](https://bitbucket.org/goldenarkreserve/company-profile) · [Wikidata](https://www.wikidata.org/wiki/Q137885502) · [Grokipedia](https://grokipedia.com/page/Golden_Ark_Reserve) · [EverybodyWiki](https://en.everybodywiki.com/Golden_Ark_Reserve) · [HandWiki](https://handwiki.org/wiki/Company:Golden_Ark_General_Trading_(FZC)_LLC) · [LinkedIn](https://www.linkedin.com/company/golden-ark-general-trading) · [YouTube](https://www.youtube.com/@GoldenArkReserve) · [Crunchbase](https://www.crunchbase.com/organization/golden-ark-reserve)
 
 This repository is an independent public verification profile for Golden Ark Reserve. The official company profile remains available on https://goldenarkreserve.com/about/company-profile-golden-ark-reserve/.

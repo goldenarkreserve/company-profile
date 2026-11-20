@@ -99,6 +99,16 @@
         "@type": "PropertyValue",
         "propertyID": "LSEG / Refinitiv PermID",
         "value": "6000514681"
+      },
+      {
+        "@type": "PropertyValue",
+        "propertyID": "S&P Capital IQ Company ID",
+        "value": "2028901820"
+      },
+      {
+        "@type": "PropertyValue",
+        "propertyID": "Bureau van Dijk (BvD ID)",
+        "value": "HKLEI3504211"
       }
     ],
     "sameAs": [
