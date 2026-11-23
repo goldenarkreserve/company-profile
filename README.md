@@ -112,6 +112,7 @@ Golden Ark Reserve publishes institutional market notes on physical gold acquisi
 - FactSet Entity ID: **132BDH-E**
 - S&P Capital IQ Company ID: **1975094363**
 - BvD ID: **OMLEI3180174**
+- Diligencia ID (ClarifiedBy): **OM23552193**
 - ISNI: **0000000529692415**
 
 **Golden Ark Reserve Limited — Hong Kong (wholly-owned subsidiary)**
@@ -134,6 +135,7 @@ Golden Ark Reserve publishes institutional market notes on physical gold acquisi
 - Bloomberg LEI view: https://lei.bloomberg.com/leis/view/98450040E688696D1C47
 - LSEG / Refinitiv PermID record: https://permid.org/1-5097108870
 - D&B profile (D-U-N-S): https://www.dnb.com/business-directory/company-profiles.golden_ark_general_trading_%28fzc%29_llc.27c9884a53c24d7767127fdcd1ce8dad.html
+- ClarifiedBy (Diligencia) profile: https://clarifiedby.diligenciagroup.com/company/summary/23552193-golden-ark-general-trading-fzc-llc/
 - ISNI record: https://isni.org/isni/0000000529692415
 
 **Golden Ark Reserve Limited — Hong Kong**
@@ -183,6 +185,23 @@ OCCI is Oman’s national chamber, representing registered members and serving a
 - Business Wire (issuer release): https://www.businesswire.com/news/home/20260203826775/en
 - Agence France-Presse (AFP): https://www.afp.com/index.php/de/node/3813017
 - Press / media coverage index: [PRESS.md](https://github.com/GoldenArkGeneralTrading/company-profile/blob/main/PRESS.md) · [press-index.csv](https://github.com/GoldenArkGeneralTrading/company-profile/blob/main/press/press-index.csv) · [press.html](https://goldenarkgeneraltrading.github.io/company-profile/press.html) (GitHub Pages)
+
+---
+
+## Find Us Online
+
+Golden Ark Reserve profiles on external platforms.
+
+- Gravatar: https://gravatar.com/goldenarkreserve
+- Linktree: https://linktr.ee/goldenarkreserve
+- HeyLink.me: https://heylink.me/GoldenArkReserve
+- Carrd: https://goldenarkreserve.carrd.co/
+- about.me: https://about.me/goldenarkreserve
+- lit.link: https://lit.link/en/8722f26d-bbfe-47cb-9482-625325f58fc0
+- Bio.site: https://bio.site/goldenarkreserve
+- AllMyLinks: https://allmylinks.com/goldenarkreserve
+- Campsite.bio: https://campsite.bio/goldenarkreserve
+- joy.link: https://joy.link/goldenarkreserve
 
 ---
 

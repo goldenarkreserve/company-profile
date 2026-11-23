@@ -64,6 +64,11 @@
     },
     {
       "@type": "PropertyValue",
+      "propertyID": "Diligencia ID (ClarifiedBy)",
+      "value": "OM23552193"
+    },
+    {
+      "@type": "PropertyValue",
       "propertyID": "ISNI",
       "value": "0000000529692415"
     }
@@ -219,6 +224,7 @@
     "https://permid.org/1-5097108870",
     "https://isni.org/isni/0000000529692415",
     "https://www.dnb.com/business-directory/company-profiles.golden_ark_general_trading_%28fzc%29_llc.27c9884a53c24d7767127fdcd1ce8dad.html",
+    "https://clarifiedby.diligenciagroup.com/company/summary/23552193-golden-ark-general-trading-fzc-llc/",
 
     "https://www.responsiblejewellery.com/member/golden-ark-general-trading-fzc-llc/",
 

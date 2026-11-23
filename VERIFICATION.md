@@ -68,6 +68,8 @@ Identifiers are listed under the legal entity they belong to: Golden Ark General
 - **FactSet Entity ID:** 132BDH-E
 - **S&P Capital IQ Company ID:** 1975094363
 - **Bureau van Dijk (BvD ID):** OMLEI3180174
+- **Diligencia ID (ClarifiedBy):** OM23552193 — https://clarifiedby.diligenciagroup.com/company/summary/23552193-golden-ark-general-trading-fzc-llc/  
+  Featured as a Diamond Profile on ClarifiedBy, the specialist corporate intelligence platform of Diligencia Group focused on the Middle East and Africa. The profile provides curated, verified entity data used for counterparty due diligence, ownership review, compliance screening, and institutional research in the MEA region.
 - **ISNI:** 0000000529692415 — https://isni.org/isni/0000000529692415
 
 ### Golden Ark Reserve Limited — Hong Kong (wholly-owned subsidiary)
