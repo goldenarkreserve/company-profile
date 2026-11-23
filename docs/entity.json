@@ -1,6 +1,6 @@
 {
-  "version": "2.3",
-  "last_updated_utc": "2026-11-20",
+  "version": "2.4",
+  "last_updated_utc": "2026-11-23",
   "legal_name": "Golden Ark General Trading (FZC) LLC",
   "legal_name_ar": "القوس الذهبي للتجارة العامة (شركة منطقة حرة)",
   "trade_name": "Golden Ark Reserve",
@@ -144,6 +144,7 @@
     "factset_entity_id": "132BDH-E",
     "sp_capital_iq_company_id": "1975094363",
     "bvd_id": "OMLEI3180174",
+    "diligencia_id": "OM23552193",
     "isni": "0000000529692415"
   },
   "memberships": {
@@ -242,7 +243,8 @@
       "bloomberg_lei_view": "https://lei.bloomberg.com/leis/view/98450040E688696D1C47",
       "permid": "https://permid.org/1-5097108870",
       "isni": "https://isni.org/isni/0000000529692415",
-      "dnb_business_directory_profile": "https://www.dnb.com/business-directory/company-profiles.golden_ark_general_trading_%28fzc%29_llc.27c9884a53c24d7767127fdcd1ce8dad.html"
+      "dnb_business_directory_profile": "https://www.dnb.com/business-directory/company-profiles.golden_ark_general_trading_%28fzc%29_llc.27c9884a53c24d7767127fdcd1ce8dad.html",
+      "clarifiedby_diligencia_profile": "https://clarifiedby.diligenciagroup.com/company/summary/23552193-golden-ark-general-trading-fzc-llc/"
     },
     "registry_records_subsidiary": {
       "entity": "Golden Ark Reserve Limited",
